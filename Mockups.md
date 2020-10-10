@@ -1,1 +1,7 @@
-![Mockups : ](C:\Users\Joris\Desktop\3\mobile\movkup.png)
+Mockups : 
+
+There will be 3 pages in our application : 
+- one allowing to go to the options or play or quit
+- one to fish
+- one to upgrade fishing industries/boats
+
