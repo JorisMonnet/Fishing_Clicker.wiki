@@ -5,4 +5,4 @@ There will be 3 pages in our application :
 - one to fish
 - one to upgrade fishing industries/boats
 
-[[mockup.png]]
+[[./mockup.png]]
