@@ -1,3 +1,3 @@
 Welcome to the Fishing_Clicker wiki!
 
-[Specifications : ](Specifications)
+[Specifications](Specifications)
