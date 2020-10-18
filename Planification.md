@@ -1,1 +1,1 @@
-# Pour voir la planification, consulter ce [gantt](https://github.com/JorisMonnet/Fishing_Clicker/gant_mobile.gan)
+# Pour voir la planification, consulter ce [gantt](https://github.com/JorisMonnet/Fishing_Clicker/blob/master/gant_mobile.gan)
