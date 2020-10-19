@@ -31,3 +31,8 @@ Le but de ce projet est de développer un jeu de type « clicker » avec comme t
 -	Utilisation d’Android Studio
 -	Déploiement sur Android 10
 -	Persistance des données
+
+
+# Use Case
+
+[[UseCaseV1.PNG]]
