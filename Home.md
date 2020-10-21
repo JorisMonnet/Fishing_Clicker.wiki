@@ -21,7 +21,7 @@ Le but de ce projet est de développer un jeu de type « clicker » avec comme t
 -	Persistance des données
 
 
-[Cahier des Charges](Cahier des Charges)
+[Cahier des Charges](https://github.com/JorisMonnet/Fishing_Clicker/wiki/Cahier-des-Charges)
 
 [Specifications](Specifications)
 
