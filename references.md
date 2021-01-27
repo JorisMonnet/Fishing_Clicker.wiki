@@ -1,4 +1,4 @@
-Here are the references of the Fishing Clicker  : 
+Here are the references of Fishing Clicker  : 
 
 The game music has been created by [@JorisMonnet](https://github.com/JorisMonnet).
 
