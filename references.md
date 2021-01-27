@@ -7,4 +7,4 @@ Those tutorials has been usefull :
    - https://gist.github.com/h4ck4life/6433506
    - https://www.tutorialspoint.com/how-to-detect-shake-events-in-kotlin
 
-All pictures are from our app or from wikipedia page of Kotlin/AndroidStudio/Android
+All pictures are from our app are from wikipedia page of Kotlin/AndroidStudio/Android
