@@ -1,6 +1,6 @@
 Here are the references of the Fishing Clicker  : 
 
-The game music has been created by @JorisMonnet.
+The game music has been created by [@JorisMonnet](https://github.com/JorisMonnet).
 
 Those tutorials has been usefull : 
    - https://johncodeos.com/how-to-create-a-popup-window-in-android-using-kotlin/
